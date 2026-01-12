@@ -1,0 +1,9 @@
+workflow:
+  name: daily-data-pipeline
+  steps:
+    - name: extract
+      command: python extract.py
+    - name: transform
+      command: python transform.py
+    - name: load
+      command: python load.py
